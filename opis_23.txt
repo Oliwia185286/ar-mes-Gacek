@@ -1,0 +1,9 @@
+Projekt 23
+Układ: belka utwierdzona obustronnie, obciążenie ciągłe na górnej powierzchni
+Wymiary: L = 180 mm (x), B = 12 mm (y), H = 10 mm (z)
+Materiał: stal S235 (E = 210000 MPa, ν = 0.3, granica plastyczności ok. 235 MPa)
+Obciążenie: F = 2000 N (łącznie, rozłożone)
+Utwierdzenie: ściany x = 0 i x = L
+Kolor: naprężenie zredukowane von Misesa σ_vm [MPa], zakres w legenda_23.png
+Plik odkształcony: przemieszczenia powiększone ×100
+Jednostki w plikach .ply: milimetry (w Blenderze skala 0.001)
