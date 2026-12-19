@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Wynik MES w AR</title>
+<title>Projekt 23 - Analiza naprężeń belki</title>
 <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
 <style>
   body { margin: 0; font-family: Arial, Helvetica, sans-serif; background: #f4f4f4; color: #222; }
@@ -27,7 +27,7 @@
 <body>
 <header>
   <!-- E: wpisz własny tytuł i swoje imię i nazwisko -->
-  <h1>Analiza naprężeń belki wspornikowej</h1>
+  <h1>Projekt 23 - Analiza naprężeń belki wspornikowej</h1>
   <p>Oliwia Gacek · Laboratorium rzeczywistości wirtualnej i rozszerzonej</p>
 </header>
 <main>
@@ -35,8 +35,8 @@
   <h2>Model 1 — naprężenia</h2>
   <!-- C: src = wynik_02.glb;  F: zmień na wynik_03_scena.glb -->
   <model-viewer
-    src="wynik_03_scena.glb"
-    ios-src="wynik_02.usdz"
+    src="zal.glb"
+    ios-src="projekt_23.usdz"
     alt="Belka wspornikowa z mapą naprężeń von Misesa"
     ar
     ar-modes="scene-viewer quick-look webxr"
@@ -54,21 +54,26 @@
     -->
   </model-viewer>
 
-  <div class="legend"><img src="legenda.png" alt="Legenda: skala kolorów naprężeń von Misesa"></div>
+  <div class="legend"><img src="legenda_23.png" alt="Legenda naprężeń von Mises - od 2 do 141 MPa"></div>
 
   <!-- E: napisz dwa-trzy zdania własnymi słowami -->
   <div class="info">
-    <b>Co oglądasz:</b> Model przedstawia belkę wspornikową poddaną obciążeniu. Zastosowana mapa kolorów obrazuje rozkład naprężeń w materiale.
-    Kolor czerwony oznacza obszary o większych wartościach naprężeń, natomiast kolor niebieski wskazuje obszary o mniejszych wartościach.
-    Wizualizacja umożliwia ocenę rozkładu naprężeń oraz identyfikację miejsc najbardziej narażonych na obciążenia.
-  </div>
-  <div class="info">
-    <b>Gdzie jest maksimum i dlaczego:</b> Maksymalne naprężenia występują w pobliżu utwierdzenia belki, ponieważ w tym obszarze występuje największy moment zginający.
-  </div>
+<b>Co oglądasz:</b>
+Model przedstawia belkę stalową S235 o długości 180 mm,
+szerokości 12 mm i wysokości 10 mm.
+Belka jest utwierdzona obustronnie i obciążona siłą
+2000 N rozłożoną równomiernie na górnej powierzchni.
+Mapa kolorów przedstawia naprężenia zredukowane von Misesa.
+</div>
 
-  <h2>Model 2 — animacja ugięcia (przemieszczenia ×10)</h2>
-  <!-- G: wgraj wynik_04_animacja.glb; do tego czasu to pole jest puste -->
-  <model-viewer
+<div class="info">
+<b>Maksymalne naprężenie:</b>
+Maksymalna wartość naprężenia według legendy wynosi 141 MPa.
+Największe naprężenia występują w okolicy utwierdzeń,
+gdzie pojawiają się momenty gnące.
+</div>
+
+ 
     src="wynik_04_animacja.glb"
     alt="Animacja ugięcia belki wspornikowej"
     ar
